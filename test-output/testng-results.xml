@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-01T16:13:50 ICT" name="Default suite" finished-at="2026-04-01T16:15:31 ICT" duration-ms="100748">
+    <groups>
+    </groups>
+    <test started-at="2026-04-01T16:13:50 ICT" name="Default test" finished-at="2026-04-01T16:15:31 ICT" duration-ms="100748">
+      <class name="TestNG.Giao_Dien_Hoc_Vien">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:13:50 ICT" name="beforeTest" finished-at="2026-04-01T16:13:52 ICT" duration-ms="2393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="TC1()[pri:1, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:13:52 ICT" name="TC1" finished-at="2026-04-01T16:14:44 ICT" duration-ms="51601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC1 -->
+        <test-method signature="TC2()[pri:2, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:14:44 ICT" name="TC2" finished-at="2026-04-01T16:14:44 ICT" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC2 -->
+        <test-method signature="TC3()[pri:3, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:14:44 ICT" name="TC3" finished-at="2026-04-01T16:14:44 ICT" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC3 -->
+        <test-method signature="TC4()[pri:4, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:14:44 ICT" name="TC4" finished-at="2026-04-01T16:14:45 ICT" duration-ms="594" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC4 -->
+        <test-method signature="TC5()[pri:5, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:14:45 ICT" name="TC5" finished-at="2026-04-01T16:15:10 ICT" duration-ms="25194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC5 -->
+        <test-method signature="TC6()[pri:6, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:15:10 ICT" name="TC6" finished-at="2026-04-01T16:15:30 ICT" duration-ms="20473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC6 -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:TestNG.Giao_Dien_Hoc_Vien@7dcf94f8]" started-at="2026-04-01T16:15:30 ICT" name="afterTest" finished-at="2026-04-01T16:15:31 ICT" duration-ms="249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- TestNG.Giao_Dien_Hoc_Vien -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

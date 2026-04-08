@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [POL_AutoTest_Suite]">
+  <test thread-count="5" name="Toan_Bo_Kich_Ban_Kiem_Thu(failed)">
+    <classes>
+      <class name="TestNG.Giao_Dien_Hoc_Vien">
+        <methods>
+          <include name="beforeTest"/>
+          <include name="TC3"/>
+          <include name="afterTest"/>
+          <include name="TC4"/>
+          <include name="TC5"/>
+        </methods>
+      </class> <!-- TestNG.Giao_Dien_Hoc_Vien -->
+      <class name="TestNG.Them_CapNhatKhoaHoc">
+        <methods>
+          <include name="TC1"/>
+          <include name="afterTest"/>
+          <include name="TC2"/>
+          <include name="beforeTest"/>
+        </methods>
+      </class> <!-- TestNG.Them_CapNhatKhoaHoc -->
+      <class name="TestNG.StudentVerificationTest">
+        <methods>
+          <include name="testAddAndVerify"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestNG.StudentVerificationTest -->
+      <class name="TestNG.StudentManagementTest">
+        <methods>
+          <include name="testDeleteAllStudents"/>
+          <include name="tearDown"/>
+          <include name="testSearchAllStudents"/>
+          <include name="testEditAllStudents"/>
+          <include name="testAddAllStudents"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- TestNG.StudentManagementTest -->
+    </classes>
+  </test> <!-- Toan_Bo_Kich_Ban_Kiem_Thu(failed) -->
+</suite> <!-- Failed suite [POL_AutoTest_Suite] -->
