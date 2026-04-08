@@ -1,0 +1,62 @@
+{
+  "locators": {
+    "url": "https://elearning.plt.pro.vn/",
+    "locInputEmail": "//input[@name='email' or @placeholder='Email' or @type='text']",
+    "locInputPass": "//input[@type='password']",
+    "locBtnLogin": "//button[contains(., 'Đăng nhập') or @type='submit']",
+    "locMenuStudent": "//div[contains(@class, 'v-list-item__title') and contains(text(), 'Quản lý học viên')]",
+    "locBtnAddNew": "//button[contains(., 'Thêm mới')]",
+    "locInputSearch": "//input[contains(@placeholder, 'Search') or contains(@type, 'text')]",
+    "locInputDate": "//label[contains(text(), 'Ngày sinh')]/following-sibling::input | //label[contains(text(), 'Ngày sinh')]/..//input",
+    "locRadioMale": "//label[contains(text(), 'Nam')]",
+    "locBtnSaveForm": "//div[contains(@class, 'v-card__actions')]//button[contains(., 'Thêm') or contains(., 'Lưu')]",
+    "locBtnSuccessOK": "/html/body/div[2]/div/div[6]/button[1]",
+    "locCellCode": "//table/tbody/tr[1]/td[1]",
+    "locCellHoDem": "//table/tbody/tr[1]/td[2]",
+    "locCellTen": "//table/tbody/tr[1]/td[3]",
+    "locCellPhone": "//table/tbody/tr[1]/td[4]",
+    "locCellEmail": "//table/tbody/tr[1]/td[5]"
+  },
+  "loginInfo": {
+    "email": "test.pltsolutions@gmail.com",
+    "pass": "plt@intern_051224"
+  },
+  "studentList": [
+    {
+      "expectedName": "Nguyễn Quốc Bảo",
+      "expectedPhone": "0901234567",
+      "expectedAddress": "Số 15, ngõ 84, đường Chùa Láng, Phường Láng Thượng, Quận Đống Đa, Hà Nội",
+      "expectedDob": "15082000"
+    },
+    {
+      "expectedName": "Trần Gia Khánh",
+      "expectedPhone": "0987650321",
+      "expectedAddress": "145/2A đường Nguyễn Trãi, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh",
+      "expectedDob": "22112001"
+    },
+    {
+      "expectedName": "Lê Mạnh Hùng",
+      "expectedPhone": "0933445566",
+      "expectedAddress": "Số 88, đường Đồng Khởi, Phường Tam Hiệp, TP. Biên Hòa, Đồng Nai",
+      "expectedDob": "05121999"
+    },
+    {
+      "expectedName": "Phạm Trí Dũng",
+      "expectedPhone": "0977889900",
+      "expectedAddress": "Số 45, hẻm 12, đường Trần Phú, Phường Hải Châu 1, Quận Hải Châu, TP. Đà Nẵng",
+      "expectedDob": "30042002"
+    },
+    {
+      "expectedName": "Hoàng Thiên Ân",
+      "expectedPhone": "0912305678",
+      "expectedAddress": "Căn hộ 402, Chung cư CT2, Khu đô thị Vĩnh Điềm Trung, TP. Nha Trang, Khánh Hòa",
+      "expectedDob": "14022003"
+    },
+    {
+      "expectedName": "Vũ Đức Hải",
+      "expectedPhone": "0922034455",
+      "expectedAddress": "Khu dân cư An Phú, đường Lê Hồng Phong, Phường Đằng Hải, Quận Hải An, TP. Hải Phòng",
+      "expectedDob": "02092000"
+    }
+  ]
+}

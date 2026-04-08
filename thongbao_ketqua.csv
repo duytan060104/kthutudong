@@ -1,0 +1,3 @@
+TestCase,ExpectedTitle,ExpectedMessage
+TC_ThemThanhCong,Thêm mới thành công,Hãy kiểm tra lại dữ liệu bạn vừa thêm xem sao!
+TC_ThemThatBai_ThieuThongTin,Thông tin nhập thiếu,Bạn hãy kiểm tra lại những thông tin bắt buộc mà form cần phải có

@@ -1,0 +1,65 @@
+{
+  "assignment_name": "Bài tập Kiến thức IT Tổng hợp",
+  "questions": [
+    {
+      "question_title": "Java Access Modifiers",
+      "question_content": "Trong Java, access modifier nào cho phép truy cập từ bất kỳ đâu?",
+      "answers": ["private", "protected", "public", "default"],
+      "correct_index": 2
+    },
+    {
+      "question_title": "SQL Join",
+      "question_content": "Câu lệnh nào dùng để lấy tất cả bản ghi từ bảng bên trái và các bản ghi khớp từ bảng bên phải?",
+      "answers": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL JOIN"],
+      "correct_index": 1
+    },
+    {
+      "question_title": "HTTP Status Code",
+      "question_content": "Mã lỗi HTTP 404 có ý nghĩa gì?",
+      "answers": ["Internal Server Error", "Unauthorized", "Forbidden", "Not Found"],
+      "correct_index": 3
+    },
+    {
+      "question_title": "OSI Model",
+      "question_content": "Tầng nào trong mô hình OSI chịu trách nhiệm định tuyến (routing)?",
+      "answers": ["Physical Layer", "Data Link Layer", "Network Layer", "Transport Layer"],
+      "correct_index": 2
+    },
+    {
+      "question_title": "Git Commands",
+      "question_content": "Lệnh nào dùng để tải code từ repository từ xa về máy local và merge vào branch hiện tại?",
+      "answers": ["git push", "git fetch", "git pull", "git commit"],
+      "correct_index": 2
+    },
+    {
+      "question_title": "Data Structures",
+      "question_content": "Cấu trúc dữ liệu nào hoạt động theo nguyên tắc LIFO (Last In First Out)?",
+      "answers": ["Queue", "Stack", "Linked List", "Array"],
+      "correct_index": 1
+    },
+    {
+      "question_title": "HTML Tags",
+      "question_content": "Thẻ HTML nào dùng để tạo một danh sách không thứ tự?",
+      "answers": ["<ul>", "<ol>", "<li>", "<list>"],
+      "correct_index": 0
+    },
+    {
+      "question_title": "Agile/Scrum",
+      "question_content": "Trong Scrum, ai là người chịu trách nhiệm tối ưu hóa giá trị của sản phẩm?",
+      "answers": ["Scrum Master", "Development Team", "Product Owner", "Stakeholder"],
+      "correct_index": 2
+    },
+    {
+      "question_title": "IP Addressing",
+      "question_content": "Địa chỉ IP nào sau đây là địa chỉ Loopback tiêu chuẩn?",
+      "answers": ["192.168.1.1", "127.0.0.1", "8.8.8.8", "10.0.0.1"],
+      "correct_index": 1
+    },
+    {
+      "question_title": "Programming Concepts",
+      "question_content": "Tính chất nào của hướng đối tượng (OOP) cho phép một lớp con sử dụng lại code của lớp cha?",
+      "answers": ["Đóng gói (Encapsulation)", "Đa hình (Polymorphism)", "Trừu tượng (Abstraction)", "Kế thừa (Inheritance)"],
+      "correct_index": 3
+    }
+  ]
+}

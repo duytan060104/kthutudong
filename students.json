@@ -1,0 +1,32 @@
+{
+  "school": "CÔNG TY TNHH PLT SOLUTIONS",
+  "students": [
+    {
+      "studentName": "Nguyễn Văn An",
+      "studentCode": "SVAUTO01",
+      "studentEmail": "an.nguyen@plt.pro.vn",
+      "studentPhone": "0901254567",
+      "studentAddress": "Quận 1, TP HCM",
+      "birthDate": "01012000",
+      "gender": "Nam"
+    },
+    {
+      "studentName": "Trần Thị Bình",
+      "studentCode": "SVAUTO02",
+      "studentEmail": "binh.tran@plt.pro.vn",
+      "studentPhone": "0907654321",
+      "studentAddress": "Quận 7, TP HCM",
+      "birthDate": "15051998",
+      "gender": "Nữ"
+    },
+	{
+	  "studentName": "Vũ Hoàng Phi Hùng",
+	  "studentCode": "SVAUTO03",
+	  "studentEmail": "hung.tran@plt.pro.vn",
+	  "studentPhone": "0908654321",
+	  "studentAddress": "Quận Bình Thạch, TP HCM",
+	  "birthDate": "15052004",
+	  "gender": "Nam"
+	}
+  ]
+}
