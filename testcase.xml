@@ -1,0 +1,14 @@
+
+<suite name="POL_AutoTest_Suite" verbose="1">
+    
+    <test name="Toan_Bo_Kich_Ban_Kiem_Thu">
+        <classes>
+            <class name="testcase.Giao_Dien_Hoc_Vien"/>
+            <class name="testcase.StudentManagementTest"/>
+            <class name="testcase.StudentVerificationTest"/>
+            <class name="testcase.Them_CapNhatKhoaHoc"/>
+            <class name="testcase.AssignmentManagementTest"/>
+        </classes>
+    </test>
+    
+</suite>
